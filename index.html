@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+  <title>LEAD OS</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <nav>
+    <h1>LEAD OS</h1>
+  </nav>
+
+  <section class="dashboard">
+
+    <div class="card">
+      <h2>Today's Focus</h2>
+      <p id="quote">
+  Discipline creates freedom.
+</p>>
+    </div>
+
+    <div class="card">
+      <h2>Habit Tracker</h2>
+
+      <ul>
+        <li>Gym</li>
+        <li>Coding</li>
+        <li>Reading</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>Deep Work Timer</h2>
+
+      <h1 id="timer">25:00</h1>
+
+      <button onclick="startTimer()">
+        Start
+      </button>
+    </div>
+
+    <div class="card">
+      <h2>Startup Vault</h2>
+
+      <textarea
+        id="vault"
+        placeholder="Write startup ideas..."
+      ></textarea>
+
+      <button onclick="saveVault()">
+        Save
+      </button>
+
+    </div>
+
+  </section>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
