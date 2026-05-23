@@ -17,9 +17,6 @@ Aesthetic Founder Life Operating System for ambitious builders.
 ## 🎯 Purpose
 Built to help founders and students stay focused, disciplined, and organized.
 
-## 🔥 Live Preview
-(Add your deployed link here later)
-
 ## 💡 Future Upgrades
 - AI productivity assistant
 - cloud sync
